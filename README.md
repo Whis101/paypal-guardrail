@@ -68,7 +68,7 @@ cd backend
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -e ".[dev]"
-pytest -q                       # 66 tests, no network needed
+pytest -q                       # 67 tests, no network needed
 uvicorn app.main:app --reload   # http://localhost:8000/docs
 ```
 

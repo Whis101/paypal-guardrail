@@ -36,7 +36,7 @@ links to the PayPal sandbox capture.
 - **Backend**: FastAPI, SQLAlchemy 2, SQLite. Money is integer cents end to end.
   Approvals use an atomic compare-and-set UPDATE, so a double click can't double-charge.
 - **Frontend**: React + TypeScript + Vite, AG Grid Community.
-- **Testing**: TDD with pytest, 66 tests. The rules engine has a table-driven suite.
+- **Testing**: TDD with pytest, 67 tests. The rules engine has a table-driven suite.
   The Claude and PayPal clients are tested against injected fakes that assert the exact
   request payloads. API tests run the full flow with dependency overrides.
 
